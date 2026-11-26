@@ -1,11 +1,16 @@
-import "./App.css";
+import Header from "./components/Header"
+import Sidebar from "./components/Sidebar"
+import MainPane from "./components/MainPane"
+import "./App.css"
 
-function App() {
+export default function App() {
   return (
-    <>
-      <div>Hello world</div>
-    </>
+    <div className="app">
+      <Header />
+      <div className="body">
+        <Sidebar />
+        <MainPane />
+      </div>
+    </div>
   );
 }
-
-export default App;
